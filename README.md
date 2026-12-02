@@ -1,6 +1,6 @@
 # caelangander.com
 
-Forward-deployed product management in healthcare SaaS. Plus a few games, sites, and experiments on the side.
+Product owner and solutions analyst in healthcare revenue cycle. Plus a few games, sites, and experiments on the side.
 
 Live at [caelangander.com](https://caelangander.com).
 
