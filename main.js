@@ -14,6 +14,12 @@
 
   const updateAria = () => {
     const active = body.dataset.active || null;
+    const bannerWrap = document.querySelector('.banner-wrap');
+    if (bannerWrap) {
+      bannerWrap.setAttribute('aria-hidden', active ? 'true' : 'false');
+      if (active) bannerWrap.setAttribute('inert', '');
+      else bannerWrap.removeAttribute('inert');
+    }
     // only the tiles are disclosures; the Learn page's closing "Get in touch" also carries data-go
     document.querySelectorAll('[data-go][aria-expanded]').forEach((tile) => {
       const target = tile.getAttribute('data-go');
