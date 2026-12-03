@@ -51,6 +51,7 @@ Third-party images keep their own terms and are not covered by the license below
 
 - `assets/mizzou-quad.webp`: cropped from ["Jesse Hall Aerial"](https://commons.wikimedia.org/wiki/File:Jesse_Hall_Aerial.jpg) by [Lectrician2](https://commons.wikimedia.org/wiki/User:Lectrician2), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The cropped version is shared under the same license.
 - `assets/oracle-health-campus.webp`: ["Innovations first floor"](https://commons.wikimedia.org/wiki/File:Innovations_first_floor.jpg) by Hookmeupbarb, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), shown in full and resized.
+- `assets/pt-room.webp`: ["A physical therapy room in the newly opened surgical unit… at Naval Medical Center San Diego"](https://commons.wikimedia.org/wiki/File:US_Navy_110810-N-UB993-034_A_physical_therapy_room_in_the_newly_opened_surgical_unit_for_wounded,_ill_and_injured_service_members_at_Naval_Medical.jpg), U.S. Navy photo by Mass Communication Specialist 1st Class Anastasia Puscian, public domain (work of the U.S. federal government), cropped and resized.
 - `assets/aurora-install.webp`: © EnergyLink, from its [City of Aurora case study](https://goenergylink.com/case-studies/city-of-aurora/).
 - `assets/logos/`: trademarks of WellSky, Aptive Resources, Oracle and EnergyLink, used only to identify former and current employers. The Oracle mark is from [Simple Icons](https://simpleicons.org/) (CC0).
 
