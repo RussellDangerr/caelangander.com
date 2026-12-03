@@ -1330,6 +1330,26 @@ body[data-active="explore"] .cluster[data-cluster="explore"] .panel-inner {
   max-width: 68ch;
 }
 .case-card--flagship .case-photo { max-width: 68ch; }
+/* Wide screens: the flagship's photo sits in the right-hand space its text leaves empty,
+   starting level with the role line; the story and tags still run the full width */
+@media (min-width: 961px) {
+  .case-card--flagship {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+    column-gap: 40px;
+    row-gap: 10px;
+    align-content: start;
+  }
+  .case-card--flagship > * { grid-column: 1; }
+  .case-card--flagship > :is(.exp-top, .case-detail, .exp-tags) { grid-column: 1 / -1; }
+  .case-card--flagship > .case-photo {
+    grid-column: 2;
+    grid-row: 3 / span 4;
+    align-self: start;
+    max-width: none;
+    margin: 4px 0 0;
+  }
+}
 
 /* Expandable deep-dive disclosure inside a case card */
 .case-expand {
